@@ -1,0 +1,510 @@
+aesgcm
+# cycles converted at 64000000 Hz (15.625 ns per cycle)
+
+construction/label,operation/mode,payload_bytes,n,source,min_cycles,q1_cycles,median_cycles,mean_cycles,q3_cycles,iqr_cycles,max_cycles,sd_cycles,mean_minus_min_cycles,mean_minus_min_pct,max_minus_min_pct,min_ns,median_ns,mean_ns,iqr_ns,max_ns,sd_ns,mean_minus_min_ns,flagged_wide_spread,device_stats_crosscheck,notes
+
+AES128 seal,whole op,8,1000,samples,22220,22221,22221,22256.318,22221,0,24407,262.909,36.318,0.163,9.842,347187.5,347203.125,347754.969,0,381359.375,4107.947,567.469,yes,ok,max exceeds min by 9.84 % (> 5.00 % threshold): likely interrupt contamination
+
+AES128 open,whole op valid,8,1000,samples,22341,22341,22341,22377.887,22341,0,24557,272.397,36.887,0.165,9.919,349078.125,349078.125,349654.484,0,383703.125,4256.207,576.359,yes,ok,max exceeds min by 9.92 % (> 5.00 % threshold): likely interrupt contamination
+
+AES128 open,whole op bad tag,8,1000,samples,20007,20007,20007,20039.146,20007,0,22163,255.15,32.146,0.161,10.776,312609.375,312609.375,313111.656,0,346296.875,3986.725,502.281,yes,ok,max exceeds min by 10.78 % (> 5.00 % threshold): likely interrupt contamination
+
+AES128 ksch,key sched only,0,1000,samples,6367,6367,6367,6376.709,6367,0,8525,137.038,9.709,0.152,33.894,99484.375,99484.375,99636.078,0,133203.125,2141.216,151.703,yes,ok,max exceeds min by 33.89 % (> 5.00 % threshold): likely interrupt contamination
+
+AES256 seal,whole op,8,1000,samples,25439,25440,25440,25482.73,25440,0,27677,292.299,43.73,0.172,8.798,397484.375,397500,398167.656,0,432453.125,4567.168,683.281,yes,ok,max exceeds min by 8.80 % (> 5.00 % threshold): likely interrupt contamination
+
+AES256 open,whole op valid,8,1000,samples,25553,25554,25554,25596.483,25554,0,27852,290.899,43.483,0.17,8.997,399265.625,399281.25,399945.047,0,435187.5,4545.301,679.422,yes,ok,max exceeds min by 9.00 % (> 5.00 % threshold): likely interrupt contamination
+
+AES256 open,whole op bad tag,8,1000,samples,22446,22446,22446,22482.38,22446,0,24593,269.986,36.38,0.162,9.565,350718.75,350718.75,351287.188,0,384265.625,4218.524,568.438,yes,ok,max exceeds min by 9.57 % (> 5.00 % threshold): likely interrupt contamination
+
+AES256 ksch,key sched only,0,1000,samples,7213,7213,7213,7222.476,7213,0,9167,133.089,9.476,0.131,27.09,112703.125,112703.125,112851.188,0,143234.375,2079.509,148.062,yes,ok,max exceeds min by 27.09 % (> 5.00 % threshold): likely interrupt contamination
+
+AES128 seal,whole op,100,1000,samples,63015,63015,63015,63115.12,63015,0,65091,436.761,100.12,0.159,3.294,984609.375,984609.375,986173.75,0,1017046.875,6824.394,1564.375,,ok,
+
+AES128 open,whole op valid,100,1000,samples,63134,63135,63135,63240.974,63135,0,65288,452.841,106.974,0.169,3.412,986468.75,986484.375,988140.219,0,1020125,7075.644,1671.469,,ok,
+
+AES128 open,whole op bad tag,100,1000,samples,46753,46753,46753,46830.294,46753,0,48878,388.084,77.294,0.165,4.545,730515.625,730515.625,731723.344,0,763718.75,6063.817,1207.719,,ok,
+
+AES256 seal,whole op,100,1000,samples,70832,70832,70832,70949.686,70832,0,72959,477.881,117.686,0.166,3.003,1106750,1106750,1108588.844,0,1139984.375,7466.885,1838.844,,ok,
+
+AES256 open,whole op valid,100,1000,samples,70949,70950,70950,71068.629,70950,0,73092,473.662,119.629,0.169,3.02,1108578.125,1108593.75,1110447.328,0,1142062.5,7400.976,1869.203,,ok,
+
+AES256 open,whole op bad tag,100,1000,samples,49104,49104,49104,49187.869,49104,0,51326,405.5,83.869,0.171,4.525,767250,767250,768560.453,0,801968.75,6335.932,1310.453,,ok,
+
+AES128 seal,whole op,4096,1000,samples,1751970,1751982,1752026,1752677.889,1753829,1847,1753956,899.182,707.889,0.04,0.113,27374531.25,27375406.25,27385592.016,28859.375,27405562.5,14049.714,11060.766,,ok,
+
+AES128 open,whole op valid,4096,1000,samples,1752147,1752183,1752197,1752861.375,1754054,1871,1754086,903.055,714.375,0.041,0.111,27377296.875,27378078.125,27388458.984,29234.375,27407593.75,14110.227,11162.109,,ok,
+
+AES128 open,whole op bad tag,4096,1000,samples,1148975,1151016,1151018,1150795.044,1151018,2,1151019,627.15,1820.044,0.158,0.178,17952734.375,17984656.25,17981172.562,31.25,17984671.875,9799.226,28438.188,,ok,
+
+AES256 seal,whole op,4096,1000,samples,1954404,1954419,1956274,1955387.193,1956287,1868,1956354,935.333,983.193,0.05,0.1,30537562.5,30566781.25,30552924.891,29187.5,30568031.25,14614.579,15362.391,,ok,
+
+AES256 open,whole op valid,4096,1000,samples,1954531,1954576,1956456,1955554.276,1956468,1892,1956502,947.971,1023.276,0.052,0.101,30539546.875,30569625,30555535.562,29562.5,30570343.75,14812.053,15988.688,,ok,
+
+AES256 open,whole op bad tag,4096,1000,samples,1151423,1153477,1153479,1153259.462,1153479,2,1153480,625.648,1836.462,0.159,0.179,17990984.375,18023109.375,18019679.094,31.25,18023125,9775.743,28694.719,,ok,
+
+
+label                        mode                     size     n      min cyc   median cyc     mean cyc    gap % spread %
+AES128 seal                  whole op                    8  1000        22220        22221    22256.318     0.16     9.84   <-- WIDE SPREAD
+AES128 open                  whole op valid              8  1000        22341        22341    22377.887     0.17     9.92   <-- WIDE SPREAD
+AES128 open                  whole op bad tag            8  1000        20007        20007    20039.146     0.16    10.78   <-- WIDE SPREAD
+AES128 ksch                  key sched only              0  1000         6367         6367     6376.709     0.15    33.89   <-- WIDE SPREAD
+AES256 seal                  whole op                    8  1000        25439        25440     25482.73     0.17     8.80   <-- WIDE SPREAD
+AES256 open                  whole op valid              8  1000        25553        25554    25596.483     0.17     9.00   <-- WIDE SPREAD
+AES256 open                  whole op bad tag            8  1000        22446        22446     22482.38     0.16     9.57   <-- WIDE SPREAD
+AES256 ksch                  key sched only              0  1000         7213         7213     7222.476     0.13    27.09   <-- WIDE SPREAD
+AES128 seal                  whole op                  100  1000        63015        63015     63115.12     0.16     3.29
+AES128 open                  whole op valid            100  1000        63134        63135    63240.974     0.17     3.41
+AES128 open                  whole op bad tag          100  1000        46753        46753    46830.294     0.17     4.55
+AES256 seal                  whole op                  100  1000        70832        70832    70949.686     0.17     3.00
+AES256 open                  whole op valid            100  1000        70949        70950    71068.629     0.17     3.02
+AES256 open                  whole op bad tag          100  1000        49104        49104    49187.869     0.17     4.53
+AES128 seal                  whole op                 4096  1000      1751970      1752026  1752677.889     0.04     0.11
+AES128 open                  whole op valid           4096  1000      1752147      1752197  1752861.375     0.04     0.11
+AES128 open                  whole op bad tag         4096  1000      1148975      1151018  1150795.044     0.16     0.18
+AES256 seal                  whole op                 4096  1000      1954404      1956274  1955387.193     0.05     0.10
+AES256 open                  whole op valid           4096  1000      1954531      1956456  1955554.276     0.05     0.10
+AES256 open                  whole op bad tag         4096  1000      1151423      1153479  1153259.462     0.16     0.18
+
+20 benchmark(s); 8 flagged for a spread wider than 5.00 % (interrupt contamination); 0 with disagreeing on-device statistics; 0 unusable.
+note: line 115: duplicate BENCHSAMPLES for AES128 ksch / key sched only / 0 B; keeping the FIRST
+note: line 147: duplicate BENCHSAMPLES for AES256 ksch / key sched only / 0 B; keeping the FIRST
+note: line 179: duplicate BENCHSAMPLES for AES128 ksch / key sched only / 0 B; keeping the FIRST
+note: line 211: duplicate BENCHSAMPLES for AES256 ksch / key sched only / 0 B; keeping the FIRST
+
+-------------------------------------------------------
+ascon
+# cycles converted at 64000000 Hz (15.625 ns per cycle)
+
+construction/label,operation/mode,payload_bytes,n,source,min_cycles,q1_cycles,median_cycles,mean_cycles,q3_cycles,iqr_cycles,max_cycles,sd_cycles,mean_minus_min_cycles,mean_minus_min_pct,max_minus_min_pct,min_ns,median_ns,mean_ns,iqr_ns,max_ns,sd_ns,mean_minus_min_ns,flagged_wide_spread,device_stats_crosscheck,notes
+
+Ascon seal,whole op,8,1000,samples,2379,2384,2384,2389.941,2384,0,5411,126.771,10.941,0.46,127.449,37171.875,37250,37342.828,0,84546.875,1980.801,170.953,yes,ok,max exceeds min by 127.45 % (> 5.00 % threshold): likely interrupt contamination
+
+Ascon open,whole op,8,1000,samples,2550,2622,2622,2627.603,2622,0,5234,111.071,77.603,3.043,105.255,39843.75,40968.75,41056.297,0,81781.25,1735.491,1212.547,yes,ok,max exceeds min by 105.25 % (> 5.00 % threshold): likely interrupt contamination
+
+Ascon open,bad tag,8,1000,samples,2581,2653,2653,2658.656,2653,0,5363,114.204,77.656,3.009,107.788,40328.125,41453.125,41541.5,0,83796.875,1784.444,1213.375,yes,ok,max exceeds min by 107.79 % (> 5.00 % threshold): likely interrupt contamination
+
+Ascon seal,whole op,100,1000,samples,7368,7445,7445,7462.801,7445,0,10400,212.053,94.801,1.287,41.151,115125,116328.125,116606.266,0,162500,3313.331,1481.266,yes,ok,max exceeds min by 41.15 % (> 5.00 % threshold): likely interrupt contamination
+
+Ascon open,whole op,100,1000,samples,7633,7705,7705,7721.198,7705,0,10136,185.459,88.198,1.155,32.792,119265.625,120390.625,120643.719,0,158375,2897.795,1378.094,yes,ok,max exceeds min by 32.79 % (> 5.00 % threshold): likely interrupt contamination
+
+Ascon open,bad tag,100,1000,samples,8308,8380,8380,8396.2,8380,0,10794,184.089,88.2,1.062,29.923,129812.5,130937.5,131190.625,0,168656.25,2876.385,1378.125,yes,ok,max exceeds min by 29.92 % (> 5.00 % threshold): likely interrupt contamination
+
+Ascon seal,whole op,4096,1000,samples,178644,178704,178704,179106.486,178956,252,181437,905.073,462.486,0.259,1.563,2791312.5,2792250,2798538.844,3937.5,2834953.125,14141.763,7226.344,,ok,
+
+Ascon open,whole op,4096,1000,samples,178878,178950,178950,179328.389,179154,204,181546,863.264,450.389,0.252,1.492,2794968.75,2796093.75,2802006.078,3187.5,2836656.25,13488.507,7037.328,,ok,
+
+Ascon open,bad tag,4096,1000,samples,207525,207597,207597,208034.079,207801,204,210124,901.095,509.079,0.245,1.252,3242578.125,3243703.125,3250532.484,3187.5,3283187.5,14079.61,7954.359,,ok,
+
+
+label                        mode                     size     n      min cyc   median cyc     mean cyc    gap % spread %
+Ascon seal                   whole op                    8  1000         2379         2384     2389.941     0.46   127.45   <-- WIDE SPREAD
+Ascon open                   whole op                    8  1000         2550         2622     2627.603     3.04   105.25   <-- WIDE SPREAD
+Ascon open                   bad tag                     8  1000         2581         2653     2658.656     3.01   107.79   <-- WIDE SPREAD
+Ascon seal                   whole op                  100  1000         7368         7445     7462.801     1.29    41.15   <-- WIDE SPREAD
+Ascon open                   whole op                  100  1000         7633         7705     7721.198     1.16    32.79   <-- WIDE SPREAD
+Ascon open                   bad tag                   100  1000         8308         8380       8396.2     1.06    29.92   <-- WIDE SPREAD
+Ascon seal                   whole op                 4096  1000       178644       178704   179106.486     0.26     1.56
+Ascon open                   whole op                 4096  1000       178878       178950   179328.389     0.25     1.49
+Ascon open                   bad tag                  4096  1000       207525       207597   208034.079     0.25     1.25
+
+9 benchmark(s); 6 flagged for a spread wider than 5.00 % (interrupt contamination); 0 with disagreeing on-device statistics; 0 unusable.
+
+-------------------------------------------------------
+butterknife_gcm
+# cycles converted at 64000000 Hz (15.625 ns per cycle)
+
+construction/label,operation/mode,payload_bytes,n,source,min_cycles,q1_cycles,median_cycles,mean_cycles,q3_cycles,iqr_cycles,max_cycles,sd_cycles,mean_minus_min_cycles,mean_minus_min_pct,max_minus_min_pct,min_ns,median_ns,mean_ns,iqr_ns,max_ns,sd_ns,mean_minus_min_ns,flagged_wide_spread,device_stats_crosscheck,notes
+
+V8 epoch,epoch setup,0,1000,samples,527316,527334,527336,528401.399,529926,2592,530047,1277.558,1085.399,0.206,0.518,8239312.5,8239625,8256271.859,40500,8281984.375,19961.836,16959.359,,ok,
+
+V8-DN seal,online valid,8,1000,samples,50234,50234,50234,50338.547,50234,0,52876,493.798,104.547,0.208,5.259,784906.25,784906.25,786539.797,0,826187.5,7715.588,1633.547,yes,ok,max exceeds min by 5.26 % (> 5.00 % threshold): likely interrupt contamination
+
+UR2-DN seal,online valid,8,1000,samples,93321,93333,93333,93518.374,93333,0,95960,657.698,197.374,0.212,2.828,1458140.625,1458328.125,1461224.594,0,1499375,10276.534,3083.969,,ok,
+
+V8-DN open,online valid,8,1000,samples,50388,50388,50388,50489.916,50388,0,53019,484.38,101.916,0.202,5.221,787312.5,787312.5,788904.938,0,828421.875,7568.434,1592.438,yes,ok,max exceeds min by 5.22 % (> 5.00 % threshold): likely interrupt contamination
+
+V8-DN open,online bad tag,8,1000,samples,33258,33258,33258,33325.691,33258,0,35899,394.467,67.691,0.204,7.941,519656.25,519656.25,520713.922,0,560921.875,6163.541,1057.672,yes,ok,max exceeds min by 7.94 % (> 5.00 % threshold): likely interrupt contamination
+
+UROB2 open,online valid,8,1000,samples,94001,94052,94052,94239.133,94052,0,96782,663.825,238.133,0.253,2.958,1468765.625,1469562.5,1472486.453,0,1512218.75,10372.269,3720.828,,ok,
+
+UROB2 open,online bad outer,8,1000,samples,43895,43917,43917,44002.89,43917,0,46587,450.019,107.89,0.246,6.133,685859.375,686203.125,687545.156,0,727921.875,7031.552,1685.781,yes,ok,max exceeds min by 6.13 % (> 5.00 % threshold): likely interrupt contamination
+
+V8-DN seal,online valid,100,1000,samples,91649,91649,91649,91836.179,91649,0,94357,668.373,187.179,0.204,2.955,1432015.625,1432015.625,1434940.297,0,1474328.125,10443.333,2924.672,,ok,
+
+UR2-DN seal,online valid,100,1000,samples,155669,155677,155677,155994.571,155677,0,158437,852.66,325.571,0.209,1.778,2432328.125,2432453.125,2437415.172,0,2475578.125,13322.82,5087.047,,ok,
+
+V8-DN open,online valid,100,1000,samples,91772,91774,91774,91956.866,91774,0,94478,643.352,184.866,0.201,2.949,1433937.5,1433968.75,1436826.031,0,1476218.75,10052.382,2888.531,,ok,
+
+V8-DN open,online bad tag,100,1000,samples,55188,55191,55191,55302.782,55191,0,57920,513.011,114.782,0.208,4.95,862312.5,862359.375,864105.969,0,905000,8015.791,1793.469,,ok,
+
+UROB2 open,online valid,100,1000,samples,156284,156307,156307,156622.816,156307,0,159070,843.789,338.816,0.217,1.783,2441937.5,2442296.875,2447231.5,0,2485468.75,13184.208,5294,,ok,
+
+UROB2 open,online bad outer,100,1000,samples,65546,65556,65556,65693.742,65556,0,68333,574.459,147.742,0.225,4.252,1024156.25,1024312.5,1026464.719,0,1067703.125,8975.922,2308.469,,ok,
+
+V8-DN seal,online valid,4096,1000,samples,2267681,2270586,2270816,2270197.508,2270861,275,2270990,1140.947,2516.508,0.111,0.146,35432515.625,35481500,35471836.062,4296.875,35484218.75,17827.302,39320.438,,ok,
+
+UR2-DN seal,online valid,4096,1000,samples,3256084,3256944,3259435,3258316.813,3259577,2633,3259771,1338.989,2232.813,0.069,0.113,50876312.5,50928671.875,50911200.203,41140.625,50933921.875,20921.71,34887.703,,ok,
+
+V8-DN open,online valid,4096,1000,samples,2268316,2270247,2270968,2270347.187,2271013,766,2271171,1124.019,2031.187,0.09,0.126,35442437.5,35483875,35474174.797,11968.75,35487046.875,17562.801,31737.297,,ok,
+
+V8-DN open,online bad tag,4096,1000,samples,1004408,1006809,1007045,1006491.07,1007094,285,1007231,1075.253,2083.07,0.207,0.281,15693875,15735078.125,15726422.969,4453.125,15737984.375,16800.833,32547.969,,ok,
+
+UROB2 open,online valid,4096,1000,samples,3256737,3257595,3260098,3258981.399,3260249,2654,3260462,1344.499,2244.399,0.069,0.114,50886515.625,50939031.25,50921584.359,41468.75,50944718.75,21007.796,35068.734,,ok,
+
+UROB2 open,online bad outer,4096,1000,samples,1015274,1017821,1017923,1017380.832,1017964,143,1018088,1065.585,2106.832,0.208,0.277,15863656.25,15905046.875,15896575.5,2234.375,15907625,16649.762,32919.25,,ok,
+
+
+label                        mode                     size     n      min cyc   median cyc     mean cyc    gap % spread %
+V8 epoch                     epoch setup                 0  1000       527316       527336   528401.399     0.21     0.52
+V8-DN seal                   online valid                8  1000        50234        50234    50338.547     0.21     5.26   <-- WIDE SPREAD
+UR2-DN seal                  online valid                8  1000        93321        93333    93518.374     0.21     2.83
+V8-DN open                   online valid                8  1000        50388        50388    50489.916     0.20     5.22   <-- WIDE SPREAD
+V8-DN open                   online bad tag              8  1000        33258        33258    33325.691     0.20     7.94   <-- WIDE SPREAD
+UROB2 open                   online valid                8  1000        94001        94052    94239.133     0.25     2.96
+UROB2 open                   online bad outer            8  1000        43895        43917     44002.89     0.25     6.13   <-- WIDE SPREAD
+V8-DN seal                   online valid              100  1000        91649        91649    91836.179     0.20     2.95
+UR2-DN seal                  online valid              100  1000       155669       155677   155994.571     0.21     1.78
+V8-DN open                   online valid              100  1000        91772        91774    91956.866     0.20     2.95
+V8-DN open                   online bad tag            100  1000        55188        55191    55302.782     0.21     4.95
+UROB2 open                   online valid              100  1000       156284       156307   156622.816     0.22     1.78
+UROB2 open                   online bad outer          100  1000        65546        65556    65693.742     0.23     4.25
+V8-DN seal                   online valid             4096  1000      2267681      2270816  2270197.508     0.11     0.15
+UR2-DN seal                  online valid             4096  1000      3256084      3259435  3258316.813     0.07     0.11
+V8-DN open                   online valid             4096  1000      2268316      2270968  2270347.187     0.09     0.13
+V8-DN open                   online bad tag           4096  1000      1004408      1007045   1006491.07     0.21     0.28
+UROB2 open                   online valid             4096  1000      3256737      3260098  3258981.399     0.07     0.11
+UROB2 open                   online bad outer         4096  1000      1015274      1017923  1017380.832     0.21     0.28
+
+19 benchmark(s); 4 flagged for a spread wider than 5.00 % (interrupt contamination); 0 with disagreeing on-device statistics; 0 unusable.
+
+-------------------------------------------------------
+butterknife_siv
+# cycles converted at 64000000 Hz (15.625 ns per cycle)
+
+construction/label,operation/mode,payload_bytes,n,source,min_cycles,q1_cycles,median_cycles,mean_cycles,q3_cycles,iqr_cycles,max_cycles,sd_cycles,mean_minus_min_cycles,mean_minus_min_pct,max_minus_min_pct,min_ns,median_ns,mean_ns,iqr_ns,max_ns,sd_ns,mean_minus_min_ns,flagged_wide_spread,device_stats_crosscheck,notes
+
+V8-UP seal,online valid,8,1000,samples,49940,49957,49957,50055.82,49957,0,52589,480.779,115.82,0.232,5.304,780312.5,780578.125,782122.188,0,821703.125,7512.171,1809.688,yes,ok,max exceeds min by 5.30 % (> 5.00 % threshold): likely interrupt contamination
+
+UROB2 seal,online valid,8,1000,samples,93424,93427,93427,93615.441,93427,0,96119,663.89,191.441,0.205,2.885,1459750,1459796.875,1462741.266,0,1501859.375,10373.276,2991.266,,ok,
+
+V8-UP open,online valid,8,1000,samples,50444,50472,50472,50571.549,50472,0,53127,488.772,127.549,0.253,5.319,788187.5,788625,790180.453,0,830109.375,7637.062,1992.953,yes,ok,max exceeds min by 5.32 % (> 5.00 % threshold): likely interrupt contamination
+
+V8-UP open,online bad siv,8,1000,samples,50372,50405,50405,50508.569,50405,0,53171,495.486,136.569,0.271,5.557,787062.5,787578.125,789196.391,0,830796.875,7741.965,2133.891,yes,ok,max exceeds min by 5.56 % (> 5.00 % threshold): likely interrupt contamination
+
+UR2-UP open,online valid,8,1000,samples,94064,94080,94080,94269.358,94080,0,96816,668.386,205.358,0.218,2.926,1469750,1470000,1472958.719,0,1512750,10443.534,3208.719,,ok,
+
+UR2-UP open,online bad outer,8,1000,samples,44053,44081,44081,44168.476,44081,0,46765,455.81,115.476,0.262,6.156,688328.125,688765.625,690132.438,0,730703.125,7122.038,1804.312,yes,ok,max exceeds min by 6.16 % (> 5.00 % threshold): likely interrupt contamination
+
+V8-UP seal,online valid,100,1000,samples,91144,91154,91154,91342.874,91154,0,93955,657.453,198.874,0.218,3.084,1424125,1424281.25,1427232.406,0,1468046.875,10272.707,3107.406,,ok,
+
+UROB2 seal,online valid,100,1000,samples,156107,156117,156117,156436.392,156117,0,158874,853.193,329.392,0.211,1.773,2439171.875,2439328.125,2444318.625,0,2482406.25,13331.141,5146.75,,ok,
+
+V8-UP open,online valid,100,1000,samples,91617,91627,91627,91814.491,91627,0,94373,666.29,197.491,0.216,3.008,1431515.625,1431671.875,1434601.422,0,1474578.125,10410.774,3085.797,,ok,
+
+V8-UP open,online bad siv,100,1000,samples,92307,92316,92316,92504.539,92316,0,95089,668.828,197.539,0.214,3.014,1442296.875,1442437.5,1445383.422,0,1485765.625,10450.43,3086.547,,ok,
+
+UR2-UP open,online valid,100,1000,samples,156808,156823,156823,157143.142,156823,0,159594,852.137,335.142,0.214,1.777,2450125,2450359.375,2455361.594,0,2493656.25,13314.636,5236.594,,ok,
+
+UR2-UP open,online bad outer,100,1000,samples,65742,65761,65761,65896.892,65761,0,68511,584.152,154.892,0.236,4.212,1027218.75,1027515.625,1029638.938,0,1070484.375,9127.373,2420.188,,ok,
+
+V8-UP seal,online valid,4096,1000,samples,2268313,2270297,2271000,2270382.92,2271058,761,2271233,1130.043,2069.92,0.091,0.129,35442390.625,35484375,35474733.125,11890.625,35488015.625,17656.915,32342.5,,ok,
+
+UROB2 seal,online valid,4096,1000,samples,3256851,3257683,3260182,3259063.865,3260329,2646,3260562,1343.011,2212.865,0.068,0.114,50888296.875,50940343.75,50922872.891,41343.75,50946281.25,20984.549,34576.016,,ok,
+
+V8-UP open,online valid,4096,1000,samples,2268306,2271225,2271472,2270839.563,2271517,292,2271669,1152.877,2533.563,0.112,0.148,35442281.25,35491750,35481868.172,4562.5,35494828.125,18013.708,39586.922,,ok,
+
+V8-UP open,online bad siv,4096,1000,samples,2293165,2296000,2296239,2295656.469,2296285,285,2296443,1123.692,2491.469,0.109,0.143,35830703.125,35878734.375,35869632.328,4453.125,35881921.875,17557.688,38929.203,,ok,
+
+UR2-UP open,online valid,4096,1000,samples,3257491,3258300,3260806,3259681.045,3260940,2640,3261148,1340.863,2190.045,0.067,0.112,50898296.875,50950093.75,50932516.328,41250,50955437.5,20950.979,34219.453,,ok,
+
+UR2-UP open,online bad outer,4096,1000,samples,1011849,1014308,1014505,1013957.169,1014546,238,1014688,1071.033,2108.169,0.208,0.281,15810140.625,15851640.625,15843080.766,3718.75,15854500,16734.884,32940.141,,ok,
+
+
+label                        mode                     size     n      min cyc   median cyc     mean cyc    gap % spread %
+V8-UP seal                   online valid                8  1000        49940        49957     50055.82     0.23     5.30   <-- WIDE SPREAD
+UROB2 seal                   online valid                8  1000        93424        93427    93615.441     0.20     2.88
+V8-UP open                   online valid                8  1000        50444        50472    50571.549     0.25     5.32   <-- WIDE SPREAD
+V8-UP open                   online bad siv              8  1000        50372        50405    50508.569     0.27     5.56   <-- WIDE SPREAD
+UR2-UP open                  online valid                8  1000        94064        94080    94269.358     0.22     2.93
+UR2-UP open                  online bad outer            8  1000        44053        44081    44168.476     0.26     6.16   <-- WIDE SPREAD
+V8-UP seal                   online valid              100  1000        91144        91154    91342.874     0.22     3.08
+UROB2 seal                   online valid              100  1000       156107       156117   156436.392     0.21     1.77
+V8-UP open                   online valid              100  1000        91617        91627    91814.491     0.22     3.01
+V8-UP open                   online bad siv            100  1000        92307        92316    92504.539     0.21     3.01
+UR2-UP open                  online valid              100  1000       156808       156823   157143.142     0.21     1.78
+UR2-UP open                  online bad outer          100  1000        65742        65761    65896.892     0.24     4.21
+V8-UP seal                   online valid             4096  1000      2268313      2271000   2270382.92     0.09     0.13
+UROB2 seal                   online valid             4096  1000      3256851      3260182  3259063.865     0.07     0.11
+V8-UP open                   online valid             4096  1000      2268306      2271472  2270839.563     0.11     0.15
+V8-UP open                   online bad siv           4096  1000      2293165      2296239  2295656.469     0.11     0.14
+UR2-UP open                  online valid             4096  1000      3257491      3260806  3259681.045     0.07     0.11
+UR2-UP open                  online bad outer         4096  1000      1011849      1014505  1013957.169     0.21     0.28
+
+18 benchmark(s); 4 flagged for a spread wider than 5.00 % (interrupt contamination); 0 with disagreeing on-device statistics; 0 unusable.
+
+-------------------------------------------------------
+forkskinny_gcm
+# cycles converted at 64000000 Hz (15.625 ns per cycle)
+
+construction/label,operation/mode,payload_bytes,n,source,min_cycles,q1_cycles,median_cycles,mean_cycles,q3_cycles,iqr_cycles,max_cycles,sd_cycles,mean_minus_min_cycles,mean_minus_min_pct,max_minus_min_pct,min_ns,median_ns,mean_ns,iqr_ns,max_ns,sd_ns,mean_minus_min_ns,flagged_wide_spread,device_stats_crosscheck,notes
+
+FS epoch,epoch setup,0,1000,samples,655552,655552,657529,656637.665,657661,2109,657736,1053.464,1085.665,0.166,0.333,10243000,10273890.625,10259963.516,32953.125,10277125,16460.375,16963.516,,ok,
+
+FS-DN seal,online valid,8,1000,samples,54829,54829,54829,54931.277,54829,0,57180,448.862,102.277,0.187,4.288,856703.125,856703.125,858301.203,0,893437.5,7013.472,1598.078,,ok,
+
+FS-URDN seal,online valid,8,1000,samples,111264,111264,111264,111465.976,111264,0,113650,633.768,201.976,0.182,2.144,1738500,1738500,1741655.875,0,1775781.25,9902.624,3155.875,,ok,
+
+FS-DN open,online valid,8,1000,samples,54954,54954,54954,55055.757,54954,0,57349,459.851,101.757,0.185,4.358,858656.25,858656.25,860246.203,0,896078.125,7185.177,1589.953,,ok,
+
+FS-DN open,online bad tag,8,1000,samples,41092,41092,41092,41162.31,41092,0,43379,367.186,70.31,0.171,5.566,642062.5,642062.5,643161.094,0,677796.875,5737.28,1098.594,yes,ok,max exceeds min by 5.57 % (> 5.00 % threshold): likely interrupt contamination
+
+FS-UR open,online valid,8,1000,samples,111884,111884,111884,112089.413,111884,0,114251,636.576,205.413,0.184,2.116,1748187.5,1748187.5,1751397.078,0,1785171.875,9946.506,3209.578,,ok,
+
+FS-UR open,online bad outer,8,1000,samples,57271,57271,57271,57369.314,57271,0,59469,437.531,98.314,0.172,3.838,894859.375,894859.375,896395.531,0,929203.125,6836.427,1536.156,,ok,
+
+FS-DN seal,online valid,100,1000,samples,146987,146987,146987,147257.215,146992,5,149349,717.445,270.215,0.184,1.607,2296671.875,2296671.875,2300893.984,78.125,2333578.125,11210.081,4222.109,,ok,
+
+FS-URDN seal,online valid,100,1000,samples,235687,235687,235687,236113.785,235771,84,238066,874.81,426.785,0.181,1.009,3682609.375,3682609.375,3689277.891,1312.5,3719781.25,13668.91,6668.516,,ok,
+
+FS-DN open,online valid,100,1000,samples,147112,147112,147112,147380.65,147118,6,149505,715.387,268.65,0.183,1.627,2298625,2298625,2302822.656,93.75,2336015.625,11177.929,4197.656,,ok,
+
+FS-DN open,online bad tag,100,1000,samples,73901,73901,73901,74025.44,73901,0,76041,481.197,124.44,0.168,2.896,1154703.125,1154703.125,1156647.5,0,1188140.625,7518.701,1944.375,,ok,
+
+FS-UR open,online valid,100,1000,samples,236308,236308,236308,236725.99,236380,72,238625,852.815,417.99,0.177,0.981,3692312.5,3692312.5,3698843.594,1125,3728515.625,13325.239,6531.094,,ok,
+
+FS-UR open,online bad outer,100,1000,samples,90083,90083,90083,90232.328,90083,0,92227,530.003,149.328,0.166,2.38,1407546.875,1407546.875,1409880.125,0,1441046.875,8281.292,2333.25,,ok,
+
+FS-DN seal,online valid,4096,1000,samples,4040110,4040435,4040441,4040681.822,4040460,25,4042394,622.263,571.822,0.014,0.057,63126718.75,63131890.625,63135653.469,390.625,63162406.25,9722.852,8934.719,,ok,
+
+FS-URDN seal,online valid,4096,1000,samples,5534671,5534685,5534700,5535223.702,5536462,1777,5536615,813.739,552.702,0.01,0.035,86479234.375,86479687.5,86487870.344,27765.625,86509609.375,12714.676,8635.969,,ok,
+
+FS-DN open,online valid,4096,1000,samples,4040443,4040578,4040581,4040826.777,4040596,18,4042405,612.157,383.777,0.009,0.049,63131921.875,63134078.125,63137918.391,281.25,63162578.125,9564.957,5996.516,,ok,
+
+FS-DN open,online bad tag,4096,1000,samples,1503228,1503303,1503304,1503605.468,1503304,1,1505206,676.885,377.468,0.025,0.132,23487937.5,23489125,23493835.438,15.625,23518843.75,10576.322,5897.938,,ok,
+
+FS-UR open,online valid,4096,1000,samples,5535268,5535314,5535322,5535852.436,5537091,1777,5537247,814.855,584.436,0.011,0.036,86488562.5,86489406.25,86497694.312,27765.625,86519484.375,12732.103,9131.812,,ok,
+
+FS-UR open,online bad outer,4096,1000,samples,1519376,1519466,1519467,1519789.154,1519467,1,1521369,695.593,413.154,0.027,0.131,23740250,23741671.875,23746705.531,15.625,23771390.625,10868.641,6455.531,,ok,
+
+
+label                        mode                     size     n      min cyc   median cyc     mean cyc    gap % spread %
+FS epoch                     epoch setup                 0  1000       655552       657529   656637.665     0.17     0.33
+FS-DN seal                   online valid                8  1000        54829        54829    54931.277     0.19     4.29
+FS-URDN seal                 online valid                8  1000       111264       111264   111465.976     0.18     2.14
+FS-DN open                   online valid                8  1000        54954        54954    55055.757     0.19     4.36
+FS-DN open                   online bad tag              8  1000        41092        41092     41162.31     0.17     5.57   <-- WIDE SPREAD
+FS-UR open                   online valid                8  1000       111884       111884   112089.413     0.18     2.12
+FS-UR open                   online bad outer            8  1000        57271        57271    57369.314     0.17     3.84
+FS-DN seal                   online valid              100  1000       146987       146987   147257.215     0.18     1.61
+FS-URDN seal                 online valid              100  1000       235687       235687   236113.785     0.18     1.01
+FS-DN open                   online valid              100  1000       147112       147112    147380.65     0.18     1.63
+FS-DN open                   online bad tag            100  1000        73901        73901     74025.44     0.17     2.90
+FS-UR open                   online valid              100  1000       236308       236308    236725.99     0.18     0.98
+FS-UR open                   online bad outer          100  1000        90083        90083    90232.328     0.17     2.38
+FS-DN seal                   online valid             4096  1000      4040110      4040441  4040681.822     0.01     0.06
+FS-URDN seal                 online valid             4096  1000      5534671      5534700  5535223.702     0.01     0.04
+FS-DN open                   online valid             4096  1000      4040443      4040581  4040826.777     0.01     0.05
+FS-DN open                   online bad tag           4096  1000      1503228      1503304  1503605.468     0.03     0.13
+FS-UR open                   online valid             4096  1000      5535268      5535322  5535852.436     0.01     0.04
+FS-UR open                   online bad outer         4096  1000      1519376      1519467  1519789.154     0.03     0.13
+
+19 benchmark(s); 1 flagged for a spread wider than 5.00 % (interrupt contamination); 0 with disagreeing on-device statistics; 0 unusable.
+
+-------------------------------------------------------
+forkskinny_siv
+# cycles converted at 64000000 Hz (15.625 ns per cycle)
+
+construction/label,operation/mode,payload_bytes,n,source,min_cycles,q1_cycles,median_cycles,mean_cycles,q3_cycles,iqr_cycles,max_cycles,sd_cycles,mean_minus_min_cycles,mean_minus_min_pct,max_minus_min_pct,min_ns,median_ns,mean_ns,iqr_ns,max_ns,sd_ns,mean_minus_min_ns,flagged_wide_spread,device_stats_crosscheck,notes
+
+FS-UP seal,online valid,8,1000,samples,54387,54393,54393,54493.617,54393,0,56801,456.731,106.617,0.196,4.439,849796.875,849890.625,851462.766,0,887515.625,7136.426,1665.891,,ok,
+
+FS-UR seal,online valid,8,1000,samples,111136,111137,111137,111346.188,111137,0,113577,652.797,210.188,0.189,2.196,1736500,1736515.625,1739784.188,0,1774640.625,10199.95,3284.188,,ok,
+
+FS-UP open,online valid,8,1000,samples,54821,54822,54822,54922.835,54822,0,57211,449.761,101.835,0.186,4.36,856578.125,856593.75,858169.297,0,893921.875,7027.508,1591.172,,ok,
+
+FS-UP open,online bad siv,8,1000,samples,54915,54916,54916,55016.704,54916,0,57333,452.213,101.704,0.185,4.403,858046.875,858062.5,859636,0,895828.125,7065.834,1589.125,,ok,
+
+FS-URUP open,online valid,8,1000,samples,111741,111741,111741,111949.375,111741,0,114152,657.841,208.375,0.186,2.158,1745953.125,1745953.125,1749208.984,0,1783625,10278.769,3255.859,,ok,
+
+FS-URUP open,online bad outer,8,1000,samples,57119,57127,57127,57227.462,57127,0,59414,449.5,108.462,0.19,4.018,892484.375,892609.375,894179.094,0,928343.75,7023.437,1694.719,,ok,
+
+FS-UP seal,online valid,100,1000,samples,146313,146321,146321,146593.734,146321,0,148736,719.345,280.734,0.192,1.656,2286140.625,2286265.625,2290527.094,0,2324000,11239.763,4386.469,,ok,
+
+FS-UR seal,online valid,100,1000,samples,235196,235197,235197,235634.552,235238,41,237619,903.413,438.552,0.186,1.03,3674937.5,3674953.125,3681789.875,640.625,3712796.875,14115.827,6852.375,,ok,
+
+FS-UP open,online valid,100,1000,samples,146750,146751,146751,147023.652,146751,0,149157,735.448,273.652,0.186,1.64,2292968.75,2292984.375,2297244.562,0,2330578.125,11491.371,4275.812,,ok,
+
+FS-UP open,online bad siv,100,1000,samples,147396,147397,147397,147669.706,147397,0,149811,735.488,273.706,0.186,1.638,2303062.5,2303078.125,2307339.156,0,2340796.875,11491.997,4276.656,,ok,
+
+FS-URUP open,online valid,100,1000,samples,235800,235801,235801,236238.353,235835,34,238218,903.522,438.353,0.186,1.025,3684375,3684390.625,3691224.266,531.25,3722156.25,14117.526,6849.266,,ok,
+
+FS-URUP open,online bad outer,100,1000,samples,89803,89811,89811,89970.284,89811,0,92118,564.579,167.284,0.186,2.578,1403171.875,1403296.875,1405785.688,0,1439343.75,8821.55,2613.812,,ok,
+
+FS-UP seal,online valid,4096,1000,samples,4029316,4029546,4029572,4029795.97,4029584,38,4031438,609.677,479.97,0.012,0.053,62958062.5,62962062.5,62965562.031,593.75,62991218.75,9526.198,7499.531,,ok,
+
+FS-UR seal,online valid,4096,1000,samples,5518278,5518358,5518367,5518882.43,5520167,1809,5520346,821.86,604.43,0.011,0.037,86223093.75,86224484.375,86232537.969,28265.625,86255406.25,12841.568,9444.219,,ok,
+
+FS-UP open,online valid,4096,1000,samples,4029666,4030004,4030010,4030244.606,4030028,24,4032020,624.664,578.606,0.014,0.058,62963531.25,62968906.25,62972571.969,375,63000312.5,9760.381,9040.719,,ok,
+
+FS-UP open,online bad siv,4096,1000,samples,4054398,4054627,4054633,4054902.861,4054652,25,4056628,661.5,504.861,0.012,0.055,63349968.75,63353640.625,63357857.203,390.625,63384812.5,10335.94,7888.453,,ok,
+
+FS-URUP open,online valid,4096,1000,samples,5518887,5518970,5518979,5519497.764,5520788,1818,5520968,824.63,610.764,0.011,0.038,86232609.375,86234046.875,86242152.562,28406.25,86265125,12884.842,9543.188,,ok,
+
+FS-URUP open,online bad outer,4096,1000,samples,1513647,1513732,1513733,1514056.462,1513734,2,1515709,707.435,409.462,0.027,0.136,23650734.375,23652078.125,23657132.219,31.25,23682953.125,11053.664,6397.844,,ok,
+
+
+label                        mode                     size     n      min cyc   median cyc     mean cyc    gap % spread %
+FS-UP seal                   online valid                8  1000        54387        54393    54493.617     0.20     4.44
+FS-UR seal                   online valid                8  1000       111136       111137   111346.188     0.19     2.20
+FS-UP open                   online valid                8  1000        54821        54822    54922.835     0.19     4.36
+FS-UP open                   online bad siv              8  1000        54915        54916    55016.704     0.19     4.40
+FS-URUP open                 online valid                8  1000       111741       111741   111949.375     0.19     2.16
+FS-URUP open                 online bad outer            8  1000        57119        57127    57227.462     0.19     4.02
+FS-UP seal                   online valid              100  1000       146313       146321   146593.734     0.19     1.66
+FS-UR seal                   online valid              100  1000       235196       235197   235634.552     0.19     1.03
+FS-UP open                   online valid              100  1000       146750       146751   147023.652     0.19     1.64
+FS-UP open                   online bad siv            100  1000       147396       147397   147669.706     0.19     1.64
+FS-URUP open                 online valid              100  1000       235800       235801   236238.353     0.19     1.03
+FS-URUP open                 online bad outer          100  1000        89803        89811    89970.284     0.19     2.58
+FS-UP seal                   online valid             4096  1000      4029316      4029572   4029795.97     0.01     0.05
+FS-UR seal                   online valid             4096  1000      5518278      5518367   5518882.43     0.01     0.04
+FS-UP open                   online valid             4096  1000      4029666      4030010  4030244.606     0.01     0.06
+FS-UP open                   online bad siv           4096  1000      4054398      4054633  4054902.861     0.01     0.06
+FS-URUP open                 online valid             4096  1000      5518887      5518979  5519497.764     0.01     0.04
+FS-URUP open                 online bad outer         4096  1000      1513647      1513733  1514056.462     0.03     0.14
+
+18 benchmark(s); 0 flagged for a spread wider than 5.00 % (interrupt contamination); 0 with disagreeing on-device statistics; 0 unusable.
+
+-------------------------------------------------------
+rijndael_gcm
+# cycles converted at 64000000 Hz (15.625 ns per cycle)
+
+construction/label,operation/mode,payload_bytes,n,source,min_cycles,q1_cycles,median_cycles,mean_cycles,q3_cycles,iqr_cycles,max_cycles,sd_cycles,mean_minus_min_cycles,mean_minus_min_pct,max_minus_min_pct,min_ns,median_ns,mean_ns,iqr_ns,max_ns,sd_ns,mean_minus_min_ns,flagged_wide_spread,device_stats_crosscheck,notes
+
+RIJ epoch,epoch setup,0,1000,samples,378674,378674,378674,379254.076,380642,1968,380660,896.586,580.076,0.153,0.524,5916781.25,5916781.25,5925844.938,30750,5947812.5,14009.152,9063.688,,ok,
+
+RIJ-DN seal,online valid,8,1000,samples,76269,76269,76269,76382.892,76269,0,78157,445.739,113.892,0.149,2.475,1191703.125,1191703.125,1193482.688,0,1221203.125,6964.673,1779.562,,ok,
+
+RIJ-URDN seal,online valid,8,1000,samples,73648,73648,73648,73755.82,73648,0,75522,434.016,107.82,0.146,2.545,1150750,1150750,1152434.688,0,1180031.25,6781.507,1684.688,,ok,
+
+RIJ-DN open,online valid,8,1000,samples,76429,76429,76429,76543.705,76429,0,78326,448.834,114.705,0.15,2.482,1194203.125,1194203.125,1195995.391,0,1223843.75,7013.025,1792.266,,ok,
+
+RIJ-DN open,online bad tag,8,1000,samples,58955,58955,58955,59042.398,58955,0,60847,394.471,87.398,0.148,3.209,921171.875,921171.875,922537.469,0,950734.375,6163.617,1365.594,,ok,
+
+RIJ-UR open,online valid,8,1000,samples,74265,74265,74265,74374.093,74265,0,76150,435.806,109.093,0.147,2.538,1160390.625,1160390.625,1162095.203,0,1189843.75,6809.466,1704.578,,ok,
+
+RIJ-UR open,online bad outer,8,1000,samples,37158,37158,37158,37212.367,37158,0,39023,312.101,54.367,0.146,5.019,580593.75,580593.75,581443.234,0,609734.375,4876.577,849.484,yes,ok,max exceeds min by 5.02 % (> 5.00 % threshold): likely interrupt contamination
+
+RIJ-DN seal,online valid,100,1000,samples,203860,203860,203860,204159.812,203878,18,205752,685.046,299.812,0.147,0.928,3185312.5,3185312.5,3189997.062,281.25,3214875,10703.848,4684.562,,ok,
+
+RIJ-URDN seal,online valid,100,1000,samples,232374,232374,232374,232710.315,232376,2,234232,714.748,336.315,0.145,0.8,3630843.75,3630843.75,3636098.672,31.25,3659875,11167.932,5254.922,,ok,
+
+RIJ-DN open,online valid,100,1000,samples,204019,204019,204019,204322.892,204032,13,205916,690.437,303.892,0.149,0.93,3187796.875,3187796.875,3192545.188,203.125,3217437.5,10788.081,4748.312,,ok,
+
+RIJ-DN open,online bad tag,100,1000,samples,134366,134366,134366,134563.431,134366,0,136256,575.309,197.431,0.147,1.407,2099468.75,2099468.75,2102553.609,0,2129000,8989.211,3084.859,,ok,
+
+RIJ-UR open,online valid,100,1000,samples,232991,232991,232991,233323.967,233008,17,234859,700.797,332.967,0.143,0.802,3640484.375,3640484.375,3645686.984,265.625,3669671.875,10949.956,5202.609,,ok,
+
+RIJ-UR open,online bad outer,100,1000,samples,90727,90727,90727,90856.997,90727,0,92547,466.408,129.997,0.143,2.006,1417609.375,1417609.375,1419640.578,0,1446046.875,7287.626,2031.203,,ok,
+
+RIJ-DN seal,online valid,4096,1000,samples,5275814,5275859,5275900,5276053.554,5275902,43,5277678,525.207,239.554,0.005,0.035,82434593.75,82435937.5,82438336.781,671.875,82463718.75,8206.355,3743.031,,ok,
+
+RIJ-URDN seal,online valid,4096,1000,samples,6839403,6839411,6839412,6839967.08,6841196,1785,6841202,827.211,564.08,0.008,0.026,106865671.875,106865812.5,106874485.625,27890.625,106893781.25,12925.174,8813.75,,ok,
+
+RIJ-DN open,online valid,4096,1000,samples,5276044,5276067,5276075,5276240.844,5276076,9,5277847,525.818,196.844,0.004,0.034,82438187.5,82438671.875,82441263.188,140.625,82466359.375,8215.91,3075.688,,ok,
+
+RIJ-DN open,online bad tag,4096,1000,samples,3045135,3045142,3045143,3045788.019,3046910,1768,3046934,852.518,653.019,0.021,0.059,47580234.375,47580359.375,47590437.797,27625,47608343.75,13320.59,10203.422,,ok,
+
+RIJ-UR open,online valid,4096,1000,samples,6840004,6840060,6840062,6840606.659,6841785,1725,6841855,827.565,602.659,0.009,0.027,106875062.5,106875968.75,106884479.047,26953.125,106903984.375,12930.701,9416.547,,ok,
+
+RIJ-UR open,online bad outer,4096,1000,samples,2326083,2327859,2327861,2327521.914,2327862,3,2328083,698.876,1438.914,0.062,0.086,36345046.875,36372828.125,36367529.906,46.875,36376296.875,10919.932,22483.031,,ok,
+
+
+label                        mode                     size     n      min cyc   median cyc     mean cyc    gap % spread %
+RIJ epoch                    epoch setup                 0  1000       378674       378674   379254.076     0.15     0.52
+RIJ-DN seal                  online valid                8  1000        76269        76269    76382.892     0.15     2.48
+RIJ-URDN seal                online valid                8  1000        73648        73648     73755.82     0.15     2.54
+RIJ-DN open                  online valid                8  1000        76429        76429    76543.705     0.15     2.48
+RIJ-DN open                  online bad tag              8  1000        58955        58955    59042.398     0.15     3.21
+RIJ-UR open                  online valid                8  1000        74265        74265    74374.093     0.15     2.54
+RIJ-UR open                  online bad outer            8  1000        37158        37158    37212.367     0.15     5.02   <-- WIDE SPREAD
+RIJ-DN seal                  online valid              100  1000       203860       203860   204159.812     0.15     0.93
+RIJ-URDN seal                online valid              100  1000       232374       232374   232710.315     0.14     0.80
+RIJ-DN open                  online valid              100  1000       204019       204019   204322.892     0.15     0.93
+RIJ-DN open                  online bad tag            100  1000       134366       134366   134563.431     0.15     1.41
+RIJ-UR open                  online valid              100  1000       232991       232991   233323.967     0.14     0.80
+RIJ-UR open                  online bad outer          100  1000        90727        90727    90856.997     0.14     2.01
+RIJ-DN seal                  online valid             4096  1000      5275814      5275900  5276053.554     0.00     0.04
+RIJ-URDN seal                online valid             4096  1000      6839403      6839412   6839967.08     0.01     0.03
+RIJ-DN open                  online valid             4096  1000      5276044      5276075  5276240.844     0.00     0.03
+RIJ-DN open                  online bad tag           4096  1000      3045135      3045143  3045788.019     0.02     0.06
+RIJ-UR open                  online valid             4096  1000      6840004      6840062  6840606.659     0.01     0.03
+RIJ-UR open                  online bad outer         4096  1000      2326083      2327861  2327521.914     0.06     0.09
+
+19 benchmark(s); 1 flagged for a spread wider than 5.00 % (interrupt contamination); 0 with disagreeing on-device statistics; 0 unusable.
+
+-------------------------------------------------------
+rijndael_siv
+# cycles converted at 64000000 Hz (15.625 ns per cycle)
+
+construction/label,operation/mode,payload_bytes,n,source,min_cycles,q1_cycles,median_cycles,mean_cycles,q3_cycles,iqr_cycles,max_cycles,sd_cycles,mean_minus_min_cycles,mean_minus_min_pct,max_minus_min_pct,min_ns,median_ns,mean_ns,iqr_ns,max_ns,sd_ns,mean_minus_min_ns,flagged_wide_spread,device_stats_crosscheck,notes
+
+RIJ-UP seal,online valid,8,1000,samples,36780,36783,36783,36840.185,36783,0,38944,326.883,60.185,0.164,5.884,574687.5,574734.375,575627.891,0,608500,5107.54,940.391,yes,ok,max exceeds min by 5.88 % (> 5.00 % threshold): likely interrupt contamination
+
+RIJ-UR seal,online valid,8,1000,samples,73543,73545,73545,73652.774,73545,0,75458,436.525,109.774,0.149,2.604,1149109.375,1149140.625,1150824.594,0,1179031.25,6820.709,1715.219,,ok,
+
+RIJ-UP open,online valid,8,1000,samples,37264,37267,37267,37323.978,37267,0,39218,323.733,59.978,0.161,5.244,582250,582296.875,583187.156,0,612781.25,5058.334,937.156,yes,ok,max exceeds min by 5.24 % (> 5.00 % threshold): likely interrupt contamination
+
+RIJ-UP open,online bad siv,8,1000,samples,37321,37324,37324,37380.957,37324,0,39287,323.901,59.957,0.161,5.268,583140.625,583187.5,584077.453,0,613859.375,5060.956,936.828,yes,ok,max exceeds min by 5.27 % (> 5.00 % threshold): likely interrupt contamination
+
+RIJ-URUP open,online valid,8,1000,samples,74156,74157,74157,74267.023,74157,0,76093,444.64,111.023,0.15,2.612,1158687.5,1158703.125,1160422.234,0,1188953.125,6947.495,1734.734,,ok,
+
+RIJ-URUP open,online bad outer,8,1000,samples,37098,37101,37101,37156.431,37101,0,39194,319.204,58.431,0.158,5.65,579656.25,579703.125,580569.234,0,612406.25,4987.566,912.984,yes,ok,max exceeds min by 5.65 % (> 5.00 % threshold): likely interrupt contamination
+
+RIJ-UP seal,online valid,100,1000,samples,142327,142330,142330,142547.619,142330,0,144283,607.287,220.619,0.155,1.374,2223859.375,2223906.25,2227306.547,0,2254421.875,9488.857,3447.172,,ok,
+
+RIJ-UR seal,online valid,100,1000,samples,232030,232033,232033,232373.042,232041,8,233933,722.248,343.042,0.148,0.82,3625468.75,3625515.625,3630828.781,125,3655203.125,11285.12,5360.031,,ok,
+
+RIJ-UP open,online valid,100,1000,samples,142810,142813,142813,143029.742,142813,0,144778,603.927,219.742,0.154,1.378,2231406.25,2231453.125,2234839.719,0,2262156.25,9436.366,3433.469,,ok,
+
+RIJ-UP open,online bad siv,100,1000,samples,143419,143422,143422,143642.869,143422,0,145389,608.559,223.869,0.156,1.374,2240921.875,2240968.75,2244419.828,0,2271703.125,9508.732,3497.953,,ok,
+
+RIJ-URUP open,online valid,100,1000,samples,232645,232645,232645,232994.107,232656,11,234595,738.083,349.107,0.15,0.838,3635078.125,3635078.125,3640532.922,171.875,3665546.875,11532.547,5454.797,,ok,
+
+RIJ-URUP open,online bad outer,100,1000,samples,90601,90604,90604,90738.986,90604,0,92524,486.026,137.986,0.152,2.122,1415640.625,1415687.5,1417796.656,0,1445687.5,7594.159,2156.031,,ok,
+
+RIJ-UP seal,online valid,4096,1000,samples,4529513,4529556,4531342,4530501.486,4531389,1833,4531565,915.899,988.486,0.022,0.045,70773640.625,70802218.75,70789085.719,28640.625,70805703.125,14310.919,15445.094,,ok,
+
+RIJ-UR seal,online valid,4096,1000,samples,6828940,6828960,6828971,6829517.734,6830778,1818,6830838,840.118,577.734,0.008,0.028,106702187.5,106702671.875,106711214.594,28406.25,106731843.75,13126.842,9027.094,,ok,
+
+RIJ-UP open,online valid,4096,1000,samples,4530015,4530030,4531843,4530974.89,4531858,1828,4531887,914.107,959.89,0.021,0.041,70781484.375,70810046.875,70796482.656,28562.5,70810734.375,14282.918,14998.281,,ok,
+
+RIJ-UP open,online bad siv,4096,1000,samples,4554616,4554630,4556443,4555610.964,4556458,1828,4556502,911.079,994.964,0.022,0.041,71165875,71194421.875,71181421.312,28562.5,71195343.75,14235.615,15546.312,,ok,
+
+RIJ-URUP open,online valid,4096,1000,samples,6829556,6829620,6829633,6830177.149,6831435,1815,6831494,841.718,621.149,0.009,0.028,106711812.5,106713015.625,106721517.953,28359.375,106742093.75,13151.84,9705.453,,ok,
+
+RIJ-URUP open,online bad outer,4096,1000,samples,2322564,2324383,2324386,2324035.595,2324394,11,2324411,719.835,1471.595,0.063,0.08,36290062.5,36318531.25,36313056.172,171.875,36318921.875,11247.424,22993.672,,ok,
+
+
+label                        mode                     size     n      min cyc   median cyc     mean cyc    gap % spread %
+RIJ-UP seal                  online valid                8  1000        36780        36783    36840.185     0.16     5.88   <-- WIDE SPREAD
+RIJ-UR seal                  online valid                8  1000        73543        73545    73652.774     0.15     2.60
+RIJ-UP open                  online valid                8  1000        37264        37267    37323.978     0.16     5.24   <-- WIDE SPREAD
+RIJ-UP open                  online bad siv              8  1000        37321        37324    37380.957     0.16     5.27   <-- WIDE SPREAD
+RIJ-URUP open                online valid                8  1000        74156        74157    74267.023     0.15     2.61
+RIJ-URUP open                online bad outer            8  1000        37098        37101    37156.431     0.16     5.65   <-- WIDE SPREAD
+RIJ-UP seal                  online valid              100  1000       142327       142330   142547.619     0.16     1.37
+RIJ-UR seal                  online valid              100  1000       232030       232033   232373.042     0.15     0.82
+RIJ-UP open                  online valid              100  1000       142810       142813   143029.742     0.15     1.38
+RIJ-UP open                  online bad siv            100  1000       143419       143422   143642.869     0.16     1.37
+RIJ-URUP open                online valid              100  1000       232645       232645   232994.107     0.15     0.84
+RIJ-URUP open                online bad outer          100  1000        90601        90604    90738.986     0.15     2.12
+RIJ-UP seal                  online valid             4096  1000      4529513      4531342  4530501.486     0.02     0.05
+RIJ-UR seal                  online valid             4096  1000      6828940      6828971  6829517.734     0.01     0.03
+RIJ-UP open                  online valid             4096  1000      4530015      4531843   4530974.89     0.02     0.04
+RIJ-UP open                  online bad siv           4096  1000      4554616      4556443  4555610.964     0.02     0.04
+RIJ-URUP open                online valid             4096  1000      6829556      6829633  6830177.149     0.01     0.03
+RIJ-URUP open                online bad outer         4096  1000      2322564      2324386  2324035.595     0.06     0.08
+
+18 benchmark(s); 4 flagged for a spread wider than 5.00 % (interrupt contamination); 0 with disagreeing on-device statistics; 0 unusable.

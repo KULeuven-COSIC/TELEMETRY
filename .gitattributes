@@ -1,0 +1,2 @@
+# Preserve captured UART logs byte-for-byte, including carriage returns.
+logs/*.log -text -diff

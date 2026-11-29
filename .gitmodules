@@ -1,0 +1,3 @@
+[submodule "CHRONOS"]
+	path = CHRONOS
+	url = https://github.com/KULeuven-COSIC/CHRONOS.git

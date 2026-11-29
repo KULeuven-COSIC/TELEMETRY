@@ -1,0 +1,27 @@
+# Zephyr and west build output, in any application folder
+build/
+
+# Host build output of server/build_server.sh
+server/obj/
+*.o
+*.a
+*.d
+*.exe
+*.elf
+*.hex
+*.bin
+*.map
+
+# Output of tools/bench_dispersion.py
+out.csv
+out.tex
+out.xlsx
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
